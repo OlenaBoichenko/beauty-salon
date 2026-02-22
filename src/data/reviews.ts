@@ -1,0 +1,98 @@
+import { Review } from '@/types';
+
+export const reviews: Review[] = [
+  {
+    id: 'r1',
+    authorName: 'Jessica M.',
+    rating: 5,
+    text: 'Isabelle gave me the most beautiful balayage I have ever had. The color is so natural and dimensional — I get compliments every single day. The salon itself is gorgeous and welcoming. Already booked my next appointment!',
+    source: 'Google',
+    date: '2025-11-15',
+    isFeatured: true,
+  },
+  {
+    id: 'r2',
+    authorName: 'Priya K.',
+    rating: 5,
+    text: 'Anika is a miracle worker with curly hair. She actually listened to what I wanted and gave me a shape that looks amazing whether I style it or just air-dry. I have never felt this confident about my curls before.',
+    source: 'Google',
+    date: '2025-10-28',
+    isFeatured: true,
+  },
+  {
+    id: 'r3',
+    authorName: 'Lauren T.',
+    rating: 5,
+    text: 'Sophie did the most incredible nail art for my wedding — delicate white florals on a sheer pink base. They lasted perfectly through the ceremony and reception. She is a true artist.',
+    source: 'Google',
+    date: '2025-09-20',
+    isFeatured: true,
+  },
+  {
+    id: 'r4',
+    authorName: 'Diana R.',
+    rating: 5,
+    text: 'Elena transformed my sparse brows into something actually symmetrical and full. The brow shaping and tint was quick, painless, and the results lasted weeks. I am a loyal client for life.',
+    source: 'Google',
+    date: '2025-08-10',
+    isFeatured: true,
+  },
+  {
+    id: 'r5',
+    authorName: 'Michelle W.',
+    rating: 5,
+    text: 'The hydrating facial with Maya was heavenly. My skin was glowing for days afterward. She really took the time to analyze my skin and customize the treatment. This salon truly cares about quality.',
+    source: 'Google',
+    date: '2025-12-01',
+    isFeatured: true,
+  },
+  {
+    id: 'r6',
+    authorName: 'Sarah L.',
+    rating: 4,
+    text: 'Lovely experience overall. The salon is beautifully designed and impeccably clean. I had a gel manicure and it lasted a solid three weeks without chipping. The only reason for four stars instead of five is the wait time — I arrived on time but waited about ten minutes. Still, absolutely coming back.',
+    source: 'Google',
+    date: '2025-07-22',
+    isFeatured: true,
+  },
+  {
+    id: 'r7',
+    authorName: 'Amanda C.',
+    rating: 5,
+    text: 'I booked the bridal package for my October wedding and could not be happier. The trial run was thorough, the day-of styling was flawless, and the team made me feel so calm and pampered. Worth every penny.',
+    source: 'Google',
+    date: '2025-11-05',
+    isFeatured: false,
+  },
+  {
+    id: 'r8',
+    authorName: 'Tina N.',
+    rating: 5,
+    text: 'My lash lift and tint from Elena is hands down the best beauty investment I have made. I look awake and polished every morning without touching mascara. The results lasted about 7 weeks.',
+    source: 'Yelp',
+    date: '2025-06-18',
+    isFeatured: false,
+  },
+  {
+    id: 'r9',
+    authorName: 'Rachel B.',
+    rating: 5,
+    text: 'Came in for a root touch-up and left feeling like a completely new person. The color match was perfect and the blow-dry afterward was salon-magazine worthy. Incredible attention to detail.',
+    source: 'Google',
+    date: '2025-10-12',
+    isFeatured: false,
+  },
+  {
+    id: 'r10',
+    authorName: 'Emily F.',
+    rating: 5,
+    text: 'First time trying a chemical peel and Maya made me feel completely at ease. She explained every step, checked in on my comfort, and the results after a week were remarkable — my skin has never been smoother.',
+    source: 'Google',
+    date: '2025-09-05',
+    isFeatured: false,
+  },
+];
+
+export function getFeaturedReviews(): Review[] {
+  return reviews.filter(r => r.isFeatured);
+}
